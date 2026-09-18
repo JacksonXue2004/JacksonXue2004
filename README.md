@@ -1,22 +1,68 @@
-# Hi 👋, I'm yiyu xue
+# Hi, I'm Yiyu Xue 👋
 
-### data analyst
+### MS Information Systems @ Northeastern University
 
-- 🌱 I'm currently learning **python、mysql and I also learn how to use tableau to build a beautiful and easy-understand chart.**
+I'm a graduate student interested in **Data Analytics** and **Software Engineering**.
 
-- 📫 How to reach me **xue2223930495@icloud.com**
+I enjoy building practical projects to solve problems with data and software.
 
-- ⚡ Fun fact **playing basketball,playing guitar and listening hip-hop music.**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/JacksonXue2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="JacksonXue2004" height="30" width="40" /></a>
-</p>
+## 🎯 Currently
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/seaborn" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/> </a></p>
+- 🎓 Pursuing an MS in Information Systems at Northeastern University
+- 📊 Building projects in Data Analytics
+- 💻 Developing my Software Engineering skills
+- 🐍 Working with Python and SQL
+- 📚 Learning Java, backend development, and software engineering practices
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=JacksonXue2004&show_icons=true&locale=en&layout=compact" alt="JacksonXue2004" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=JacksonXue2004&show_icons=true&locale=en" alt="JacksonXue2004" /></p>
+## 🛠️ Skills
 
+### Data Analytics
+
+- Python
+- Pandas
+- NumPy
+- SQL / MySQL
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Tableau
+- Jupyter Notebook
+
+### Software Engineering
+
+- Python
+- Java
+- SQL
+- Git / GitHub
+- REST APIs
+- Backend Development
+- Docker
+- CI/CD
+
+
+---
+
+## 📚 Currently Learning
+
+- Data Analytics
+- SQL
+- Java
+- Backend Development
+- REST APIs
+- Docker
+- CI/CD
+
+---
+
+## 🤝 Connect With Me
+
+- 📧 Email: xue2223930495@icloud.com
+- 💻 GitHub: [@JacksonXue2004](https://github.com/JacksonXue2004)
+
+---
+
+⭐ Feel free to explore my repositories and projects!
