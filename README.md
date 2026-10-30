@@ -1,68 +1,49 @@
 # Hi, I'm Yiyu Xue 👋
 
-### MS Information Systems @ Northeastern University
+🎓 MS in Information Systems @ Northeastern University  
+💻 Backend Software Engineer | Java · Spring Boot · Next.js · Python · SQL · Node.js
 
-I'm a graduate student interested in **Data Analytics** and **Software Engineering**.
+I'm a graduate student passionate about backend development and building practical software solutions. I enjoy working with APIs, databases, and data-driven applications, with a focus on writing reliable and maintainable code.
 
-I enjoy building practical projects to solve problems with data and software.
-
----
-
-## 🎯 Currently
-
-- 🎓 Pursuing an MS in Information Systems at Northeastern University
-- 📊 Building projects in Data Analytics
-- 💻 Developing my Software Engineering skills
-- 🐍 Working with Python and SQL
-- 📚 Learning Java, backend development, and software engineering practices
+Currently seeking **Software Engineering Internship opportunities for Summer/Fall 2027**.
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-### Data Analytics
+**Languages:** Java, Python, SQL
 
-- Python
-- Pandas
-- NumPy
-- SQL / MySQL
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Tableau
-- Jupyter Notebook
+**Backend:** Spring Boot, RESTful APIs, Spring Data JPA, Next.js
 
-### Software Engineering
+**Databases:** MySQL, PostgreSQL, MongoDB
 
-- Python
-- Java
-- SQL
-- Git / GitHub
-- REST APIs
-- Backend Development
-- Docker
-- CI/CD
+**Tools:** Git, GitHub, Postman, JUnit, Docker
 
+**Cloud & DevOps:** AWS (EC2, IAM, S3), CI/CD
+
+**Data Analytics:** Pandas, NumPy, Tableau
 
 ---
 
-## 📚 Currently Learning
+## 🚀 What I'm Working On
 
-- Data Analytics
-- SQL
-- Java
-- Backend Development
-- REST APIs
-- Docker
-- CI/CD
+- Building backend applications with **Java, Spring Boot, and SQL**
+- Learning **AWS cloud services** and application deployment
+- Exploring software engineering practices, testing, and system design
+
+---
+
+## 📌 Featured Projects
+
+Check out my pinned repositories below for projects involving backend development, databases, and data analytics.
 
 ---
 
 ## 🤝 Connect With Me
 
-- 📧 Email: xue2223930495@icloud.com
-- 💻 GitHub: [@JacksonXue2004](https://github.com/JacksonXue2004)
+📧 **Email:** xue2223930495@icloud.com  
+💻 **GitHub:** [JacksonXue2004](https://github.com/JacksonXue2004)
 
 ---
 
-⭐ Feel free to explore my repositories and projects!
+⭐ Always learning, building, and improving.
