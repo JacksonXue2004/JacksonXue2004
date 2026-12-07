@@ -13,23 +13,17 @@ Currently seeking **Software Engineering Internship opportunities for Summer/Fal
 
 **Languages:** Java, Python, SQL
 
-**Backend:** Spring Boot, RESTful APIs, Spring Data JPA, Next.js
+**Backend:** Spring Boot, Node.js, FastApi, RESTful APIs, Spring Data JPA
 
 **Databases:** MySQL, PostgreSQL, MongoDB
 
-**Tools:** Git, GitHub, Postman, JUnit, Docker
+**Tools:** Git, GitHub, Postman, JUnit, Docker, Linux
 
 **Cloud & DevOps:** AWS (EC2, IAM, S3), CI/CD
 
 **Data Analytics:** Pandas, NumPy, Tableau
 
 ---
-
-## 🚀 What I'm Working On
-
-- Building backend applications with **Java, Spring Boot, and SQL**
-- Learning **AWS cloud services** and application deployment
-- Exploring software engineering practices, testing, and system design
 
 ---
 
